@@ -8,7 +8,7 @@ body {
 }
 
 .button {
-    display: block;
+    display: inline;
     width: max-content;
     margin-top: 20px;
     margin-bottom: 20px;

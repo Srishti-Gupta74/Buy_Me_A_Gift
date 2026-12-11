@@ -1,10 +1,31 @@
-body {
-    background: 
-    color:
-    font-size:
-    font-weight:
-    text-align:
-    margin-top:
+.input-button {
+    width: max-content;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 0;
+    margin-right: 0;
+    border-color: pink;
+    border-radius: 14px;
+    padding-left: 6px;
+    padding-right: 6px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+.search-button {
+    width: max-content;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 0;
+    margin-right: 0;
+    border: none;
+    background: pink;
+    border-radius: 5.6px;
+    padding-left: 6px;
+    padding-right: 6px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    color: white;
+    font-weight: bold;
 }
 
 .button {
@@ -23,5 +44,4 @@ body {
     padding-bottom: 4px;
     color: white;
     font-weight: bold;
-    
 }

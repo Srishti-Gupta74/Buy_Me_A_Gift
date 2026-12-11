@@ -1,0 +1,17 @@
+body {
+    background: 
+    color:
+    font-size:
+    font-weight:
+    text-align:
+    margin-top:
+}
+
+.button {
+    display: block;
+    width: max-content;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 0;
+    margin-right: 0;
+}

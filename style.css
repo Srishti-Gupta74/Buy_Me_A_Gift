@@ -14,4 +14,14 @@ body {
     margin-bottom: 20px;
     margin-left: 0;
     margin-right: 0;
+    border: none;
+    background: pink;
+    border-radius: 5.6px;
+    padding-left: 6px;
+    padding-right: 6px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    color: white;
+    font-weight: bold;
+    
 }

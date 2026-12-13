@@ -11,7 +11,7 @@ body {
   font-weight: 400;
   font-style: normal;
   font-size:30px;
-
+  text-shadow: 0px 0px 2px black;
   
 }
 
@@ -20,6 +20,7 @@ body {
   font-family: "Crafty Girls", cursive;
   font-weight: 400;
   font-style: normal;
+  text-shadow: 0px 0px 2px black;
 }
 
 .ending {
@@ -27,6 +28,7 @@ body {
   font-weight: 400;
   font-style: normal;
   font-size:30px;
+  text-shadow: 0px 0px 1px black;
 }
 
 

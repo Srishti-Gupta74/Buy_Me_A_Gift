@@ -80,6 +80,7 @@ body {
      font-family: "Crafty Girls", cursive;
   font-weight: 400;
   font-style: normal;
+  text-shadow: 6px -6px 6px white;
 }
 
 .product {
@@ -100,6 +101,7 @@ body {
 .product h3,
 .product p {
   margin: 6px 0;
+  text-shadow: 0px 0px 2px black;
 }
 
 .main {

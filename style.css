@@ -65,8 +65,7 @@ body {
 .button {
     display: block;
     width: max-content;
-    margin-top: 20px;
-    margin-bottom: 20px;
+    
     margin-left: auto;
     margin-right: auto;
     border: none;
@@ -87,7 +86,7 @@ body {
     display: flex;
     flex-direction: column;
     background-color: #ffc2d1;
-    padding: 16px;
+    padding: 10px;
     border-radius: 12px;
     align-items: center;
 }
@@ -96,6 +95,11 @@ body {
     width: 100%;
     height: 180px;
     object-fit: contain;
+}
+
+.product h3,
+.product p {
+  margin: 6px 0;
 }
 
 .main {

@@ -8,3 +8,8 @@ function increase() {
     count=count+1
     p1count.innerText=count;
 }
+
+function decrease() {
+    count=count-1
+    p1count.innerText=count;
+}

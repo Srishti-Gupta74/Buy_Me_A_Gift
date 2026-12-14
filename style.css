@@ -101,9 +101,8 @@ body {
 }
 
 .product:hover {
-    Background-color: #ff499e;
+    Background: linear-gradient(#ff499e, #ffb8de);
 }
-
 
 .product h3,
 .product p {

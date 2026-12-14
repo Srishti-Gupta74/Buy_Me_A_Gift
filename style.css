@@ -85,6 +85,16 @@ body {
   text-shadow: 6px -6px 6px white;
 }
 
+.cart-buttons {
+    display: flex;
+    gap: 6px;
+}
+
+.cart-buttons .button {
+    margin-left: 0;
+    margin-right: 0;
+}
+
 .product {
     display: flex;
     flex-direction: column;

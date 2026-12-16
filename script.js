@@ -4,6 +4,7 @@ let count1 = 0;
 function increase1() {
     count1 = count1 + 1;
     p1count.innerText = count1;
+    console.log("Added to Cart!")
 }
 
 function decrease1() {

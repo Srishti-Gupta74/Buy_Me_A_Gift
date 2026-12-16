@@ -88,6 +88,7 @@ body {
 .cart-buttons {
     display: flex;
     gap: 6px;
+    
 }
 
 .cart-buttons .button {
@@ -100,7 +101,10 @@ body {
     flex-direction: column;
     background-color: #ffc2d1;
     padding: 10px;
+    border: 2px solid;
+    border-color: #ffc2d1;
     border-radius: 12px;
+    box-shadow: 18px 0px 18px 0px #ff499e;;
     align-items: center;
 }
 

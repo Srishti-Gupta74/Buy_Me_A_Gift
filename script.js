@@ -1,10 +1,11 @@
 let p1count = document.getElementById("p1");
 let count1 = 0;
+let displayMessage=document.getElementById("addedProduct")
 
 function increase1() {
     count1 = count1 + 1;
     p1count.innerText = count1;
-    console.log("Added to Cart!")
+    displayMessage.textContent="Added to Cart!"
 }
 
 function decrease1() {
@@ -18,6 +19,7 @@ let count2 = 0;
 function increase2() {
     count2 = count2 + 1;
     p2count.innerText = count2;
+    displayMessage.textContent="Added to Cart!"
 }
 
 function decrease2() {

@@ -89,6 +89,7 @@ cursor: url("raspberry-cursor.png")16 13, auto;
 
 .cart-buttons {
     display: flex;
+    align-items: center;
     gap: 6px;
     
 }
@@ -96,6 +97,12 @@ cursor: url("raspberry-cursor.png")16 13, auto;
 .cart-buttons .button {
     margin-left: 0;
     margin-right: 0;
+    min-width: 2rem;
+}
+
+.cart-buttons .count {
+    min-width: 1.5em;
+    text-align: center;
 }
 
 .product {

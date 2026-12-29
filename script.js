@@ -1,31 +1,30 @@
-const product_array=document.querySelectorAll(".product")
-console.log(product_array.length)
+const productCards = document.querySelectorAll(".product")
 
-const countCart=document.querySelector(".cart")
-let countC=0
+const cartQuantityDisplay = document.querySelector(".cart")
+let cartQuantity = 0
 
-product_array.forEach(setupProduct)
+productCards.forEach(setupProduct)
 
 function setupProduct(product) {
-    const plus_button=product.querySelector(".plus")
-    const minus_button=product.querySelector(".minus")
-    
-    const countP=product.querySelector(".count")
-    let productCount=0;
+    const increaseButton = product.querySelector(".plus")
+    const decreaseButton = product.querySelector(".minus")
 
-    plus_button.addEventListener("click", function() {
-        operation(1)
-})
-    minus_button.addEventListener("click", function() {
-        operation(-1)
-})
-    
-    function operation(changeBy) {
-    if (changeBy===1 || (changeBy===-1 && productCount>0)) {
-    productCount=productCount+(changeBy)
-    countP.textContent=productCount
-    countC=countC+(changeBy)
-    countCart.textContent=countC
+    const productQuantityDisplay = product.querySelector(".count")
+    let productQuantity = 0
+
+    increaseButton.addEventListener("click", function () {
+        updateQuantity(1)
+    })
+    decreaseButton.addEventListener("click", function () {
+        updateQuantity(-1)
+    })
+
+    function updateQuantity(changeBy) {
+        if (productQuantity+changeBy>=0) {
+            productQuantity += changeBy
+            productQuantityDisplay.textContent = productQuantity
+            cartQuantity += changeBy
+            cartQuantityDisplay.textContent = cartQuantity
         }
     }
 }

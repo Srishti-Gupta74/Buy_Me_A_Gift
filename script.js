@@ -8,8 +8,8 @@ product_array.forEach(setupProduct)
 
 function setupProduct(product) {
     let plus_button=product.querySelector(".plus")
-    plus_button.addEventListener("click", function() {
     let countP=product.querySelector(".count")
+    plus_button.addEventListener("click", function() {
     let number=parseInt(countP.textContent)
     ++number;
     countP.textContent=number.toString();
@@ -18,7 +18,6 @@ function setupProduct(product) {
 
      let minus_button=product.querySelector(".minus")
     minus_button.addEventListener("click", function() {
-    let countP=product.querySelector(".count")
     let number=parseInt(countP.textContent)
     if (number>0) {
         number--

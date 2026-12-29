@@ -32,7 +32,16 @@ body {
   text-shadow: 0px 0px 1px black;
 }
 
+.cart-button {
+    display:flex;
+    direction: horizontal;
+    gap:20px;
+}
 
+.cart {
+    border-radius: 12px;
+    background: pink;
+}
 
 .input-button {
     width: max-content;
@@ -65,7 +74,7 @@ body {
     font-style:italic;
 }
 
-.button {
+.button, .plus, .minus {
     display: block;
     width: max-content;
     margin-bottom: 2px;

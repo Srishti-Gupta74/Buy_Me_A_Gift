@@ -1,32 +1,30 @@
-let product_array=document.querySelectorAll(".product")
+const product_array=document.querySelectorAll(".product")
 console.log(product_array.length)
 
-let countCart=document.querySelector(".cart")
+const countCart=document.querySelector(".cart")
 let countC=0
 
 product_array.forEach(setupProduct)
 
 function setupProduct(product) {
-    let plus_button=product.querySelector(".plus")
-    let countP=product.querySelector(".count")
+    const plus_button=product.querySelector(".plus")
+    const countP=product.querySelector(".count")
+    let productCount=0;
     plus_button.addEventListener("click", function() {
-    let number=parseInt(countP.textContent)
-    ++number;
-    countP.textContent=number.toString();
+    countP.textContent=++productCount
     countCart.textContent=++countC;
     })
 
-     let minus_button=product.querySelector(".minus")
+    const minus_button=product.querySelector(".minus")
     minus_button.addEventListener("click", function() {
-    let number=parseInt(countP.textContent)
-    if (number>0) {
-        number--
+    
+    if (productCount>0) {
+        countP.textContent=--productCount
         countCart.textContent=--countC;
     }
     else {
         console.log("Item not in cart")
     }
-    countP.textContent=number.toString()
 })
 }
 

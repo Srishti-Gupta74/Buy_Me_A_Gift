@@ -1,15 +1,15 @@
-const productCards = document.querySelectorAll(".product")
+const productCards = document.querySelectorAll(".product-card")
 
-const cartQuantityDisplay = document.querySelector(".cart")
+const cartQuantityDisplay = document.querySelector(".cart-quantity")
 let cartQuantity = 0
 
 productCards.forEach(setupProduct)
 
 function setupProduct(product) {
-    const increaseButton = product.querySelector(".plus")
-    const decreaseButton = product.querySelector(".minus")
+    const increaseButton = product.querySelector(".increase-quantity")
+    const decreaseButton = product.querySelector(".decrease-quantity")
 
-    const productQuantityDisplay = product.querySelector(".count")
+    const productQuantityDisplay = product.querySelector(".product-quantity")
     let productQuantity = 0
 
     increaseButton.addEventListener("click", function () {

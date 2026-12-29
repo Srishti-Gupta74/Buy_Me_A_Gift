@@ -1,49 +1,49 @@
 body {
-    
+
     background-image: url("jei-lee-DHIVyfAPFqQ-unsplash.jpg");
     cursor: url("raspberry-cursor.png") 8 6, auto;
- 
+
 }
 
-.heading {
- 
-  font-family: "Qwitcher Grypen", cursive;
-  font-weight: 400;
-  font-style: normal;
-  font-size:30px;
-  text-shadow: 0px 0px 2px black;
-  
+.site-header {
+
+    font-family: "Qwitcher Grypen", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    text-shadow: 0px 0px 2px black;
+
 }
 
-.content {
-   
-  font-family: "Crafty Girls", cursive;
-  font-weight: 400;
-  font-style: normal;
-  text-shadow: 0 0px 6px black;
-  color: white;
+.product-catalog {
+
+    font-family: "Crafty Girls", cursive;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: 0 0px 6px black;
+    color: white;
 }
 
-.ending {
-     font-family: "Qwitcher Grypen", cursive;
-  font-weight: 400;
-  font-style: normal;
-  font-size:30px;
-  text-shadow: 0px 0px 1px black;
+.site-footer {
+    font-family: "Qwitcher Grypen", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    text-shadow: 0px 0px 1px black;
 }
 
-.cart-button {
-    display:flex;
+.cart-summary {
+    display: flex;
     direction: horizontal;
-    gap:20px;
+    gap: 20px;
 }
 
-.cart {
+.cart-quantity {
     border-radius: 12px;
     background: pink;
 }
 
-.input-button {
+.search-input {
     width: max-content;
     margin-top: 20px;
     margin-bottom: 20px;
@@ -55,8 +55,9 @@ body {
     padding-right: 6px;
     padding-top: 4px;
     padding-bottom: 4px;
-    font-style:italic;
+    font-style: italic;
 }
+
 .search-button {
     width: max-content;
     margin-top: 20px;
@@ -71,10 +72,12 @@ body {
     padding-top: 4px;
     padding-bottom: 4px;
     color: white;
-    font-style:italic;
+    font-style: italic;
 }
 
-.button, .plus, .minus {
+.button,
+.increase-quantity,
+.decrease-quantity {
     display: block;
     width: max-content;
     margin-bottom: 2px;
@@ -89,32 +92,32 @@ body {
     padding-bottom: 4px;
     color: white;
     font-weight: bold;
-     font-family: "Crafty Girls", cursive;
-  font-weight: 400;
-  font-style: normal;
-  text-shadow: 6px -6px 6px white;
-cursor: url("raspberry-cursor.png")16 13, auto;
+    font-family: "Crafty Girls", cursive;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: 6px -6px 6px white;
+    cursor: url("raspberry-cursor.png")16 13, auto;
 }
 
-.cart-buttons {
+.quantity-controls {
     display: flex;
     align-items: center;
     gap: 6px;
-    
+
 }
 
-.cart-buttons .button {
+.quantity-controls .button {
     margin-left: 0;
     margin-right: 0;
     min-width: 2rem;
 }
 
-.cart-buttons .count {
+.quantity-controls .product-quantity {
     min-width: 1.5em;
     text-align: center;
 }
 
-.product {
+.product-card {
     display: flex;
     flex-direction: column;
     background-color: #ffc2d1;
@@ -122,29 +125,30 @@ cursor: url("raspberry-cursor.png")16 13, auto;
     border: 2px solid;
     border-color: #ffc2d1;
     border-radius: 12px;
-    box-shadow: 18px 0px 18px 0px #ff499e;;
+    box-shadow: 18px 0px 18px 0px #ff499e;
+    ;
     align-items: center;
 }
 
-.product img {
+.product-card img {
     width: 100%;
     height: 180px;
     object-fit: contain;
-}   
+}
 
-.product:hover {
+.product-card:hover {
     Background: linear-gradient(#ff499e, #ffb8de);
 }
 
-.product h3,
-.product p {
-  margin: 6px 0;
-  text-shadow: 0 0px 2px white;
+.product-card h3,
+.product-card p {
+    margin: 6px 0;
+    text-shadow: 0 0px 2px white;
 }
 
-.main {
+.product-grid {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     gap: 20px;
-    
+
 }

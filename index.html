@@ -1,817 +1,882 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Buy Me A Gift</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Crafty+Girls&family=Miss+Fajardose&family=Qwitcher+Grypen:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Crafty+Girls&family=Miss+Fajardose&family=Qwitcher+Grypen:wght@400;700&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
-    <div class="heading">
-    <h1>Buy Me A Gift</h1>
-    <h2>One stop destination to buy everything for your loved ones</h2>
+    <div class="site-header">
+        <h1>Buy Me A Gift</h1>
+        <h2>One stop destination to buy everything for your loved ones</h2>
     </div>
-    <img src="https://i.pinimg.com/736x/c9/ff/7d/c9ff7d227a69700490df64dbd783505f.jpg" width="15%"/>
-    
-    <img src="https://cdnnew.interflora.in/f_auto,q_auto,t_pnopt20prodlp/products/p-feelings-of-love-gift-hamper-110722-m.jpg" width="20%"/>
-    
-    <img src="https://i.pinimg.com/originals/c2/a3/63/c2a363402820593062c8b42cf6291092.jpg" width="20%"/>
-    
-    <img src="https://i.pinimg.com/originals/ca/ba/b2/cabab209af59895b2e0e9ae1d6fde60a.png?nii=t" width="16%"/>
-    
-    <img src="https://bbcakes.capetown/wp-content/uploads/2025/09/IMG_4457.jpg" width="16%"/>
-    <div class="content">
-    <h3>Looking for desirables?</h3>
-    <input class="input-button" type="input" placeholder="Look it up!">
-    
-    <button class="search-button">Search</button>
-    <h4>Else, allow us to introduce you to our favourites</h4>
-    
-    <div class="cart-button">
-<p>Total products in cart: </p>
-<button class="cart">0</button>
-</div>
-<h3>Teddy Bears (everyone's favourite. Bet theirs too. ;)</h3>
-    <div class="main">
-        <div class="product">
-            <img src="https://m.media-amazon.com/images/I/411gcfbR-hL._AC_UF1000,1000_QL80_.jpg" width="100%"/>
-            <h3>Classic Cuddly Teddy Bear</h3>
-            <p>₹639</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-            <p id="addedProduct"></p>
+    <img src="https://i.pinimg.com/736x/c9/ff/7d/c9ff7d227a69700490df64dbd783505f.jpg" width="15%" />
+
+    <img src="https://cdnnew.interflora.in/f_auto,q_auto,t_pnopt20prodlp/products/p-feelings-of-love-gift-hamper-110722-m.jpg"
+        width="20%" />
+
+    <img src="https://i.pinimg.com/originals/c2/a3/63/c2a363402820593062c8b42cf6291092.jpg" width="20%" />
+
+    <img src="https://i.pinimg.com/originals/ca/ba/b2/cabab209af59895b2e0e9ae1d6fde60a.png?nii=t" width="16%" />
+
+    <img src="https://bbcakes.capetown/wp-content/uploads/2025/09/IMG_4457.jpg" width="16%" />
+    <div class="product-catalog">
+        <h3>Looking for desirables?</h3>
+        <input class="search-input" type="input" placeholder="Look it up!">
+
+        <button class="search-button">Search</button>
+        <h4>Else, allow us to introduce you to our favourites</h4>
+
+        <div class="cart-summary">
+            <p>Total products in cart: </p>
+            <button class="cart-quantity">0</button>
         </div>
-        <div class="product">
-            <img src="https://i.pinimg.com/736x/ee/5b/7c/ee5b7c3d2a4171ffdec2a4225b3099dc.jpg" width="100%"/>
-            <h3>Blush Pink Plush Bear</h3>
-            <p>₹851</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
+        <h3>Teddy Bears (everyone's favourite. Bet theirs too. ;)</h3>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/411gcfbR-hL._AC_UF1000,1000_QL80_.jpg" width="100%" />
+                <h3>Classic Cuddly Teddy Bear</h3>
+                <p>₹639</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+                <p id="cart-message-classic-bear"></p>
             </div>
-            <p id="addedProduct"></p>
-        </div>
-        <div class="product">
-            <img src="https://i.pinimg.com/236x/d5/14/56/d514561003d64863dc168f19fa4ed09b.jpg" width="100%"/>
-            <h3>Sweetheart Huggable Teddy</h3>
-            <p>₹1,779</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
+            <div class="product-card">
+                <img src="https://i.pinimg.com/736x/ee/5b/7c/ee5b7c3d2a4171ffdec2a4225b3099dc.jpg" width="100%" />
+                <h3>Blush Pink Plush Bear</h3>
+                <p>₹851</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+                <p id="cart-message-blush-bear"></p>
+            </div>
+            <div class="product-card">
+                <img src="https://i.pinimg.com/236x/d5/14/56/d514561003d64863dc168f19fa4ed09b.jpg" width="100%" />
+                <h3>Sweetheart Huggable Teddy</h3>
+                <p>₹1,779</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.pinimg.com/474x/5e/d2/e9/5ed2e9bac4c51d10caca814f9d9bd135.jpg" width="100%" />
+                <h3>Cozy Snuggle Teddy Bear</h3>
+                <p>₹973</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/51gfJaalN7L._AC_UF1000,1000_QL80_.jpg" width="100%" />
+                <h3>Soft Brown Companion Bear</h3>
+                <p>₹1,362</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.pinimg.com/236x/29/f3/cf/29f3cf1b04eaa1f79a68a6b75d7fa18f.jpg" width="100%" />
+                <h3>Pastel Dream Teddy</h3>
+                <p>₹1,994</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6a046a13f92825e913e137d0/chatgpt-image-may-13-2026-05_38_54-pm-640x640.png"
+                    width="100%" />
+                <h3>Hug Me Plush Bear</h3>
+                <p>₹1,399</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/715mAMlWMBL._SY550_.jpg" width="100%" />
+                <h3>Fluffy Cuddle Buddy Bear</h3>
+                <p>₹1,674</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://rukminim2.flixcart.com/image/480/640/xif0q/stuffed-toy/e/o/v/3-feet-long-standing-cute-soft-teddy-bear-for-gift-bithday-original-imahjm4qwzdzkvu4.jpeg?q=60"
+                    width="100%" />
+                <h3>Giant Cuddle Teddy</h3>
+                <p>₹2,191</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/2026/JANUARY/17/96cbpQGq_3ae772d40de24a7ab7692d6d49e24969.jpg"
+                    width="100%" />
+                <h3>Little Love Bear</h3>
+                <p>₹606</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
             </div>
         </div>
-        <div class="product">
-            <img src="https://i.pinimg.com/474x/5e/d2/e9/5ed2e9bac4c51d10caca814f9d9bd135.jpg" width="100%"/>
-            <h3>Cozy Snuggle Teddy Bear</h3>
-            <p>₹973</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
+
+        <h3>Crochet Flowers</h3>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/7152s8nGFIL._SX679_.jpg" width="100%" />
+                <h3>Crochet Daisy Bouquet</h3>
+                <p>₹1,208</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/35564099/r/il/489101/5256654629/il_1588xN.5256654629_ocr7.jpg"
+                    width="100%" />
+                <h3>Handmade Rose Bouquet</h3>
+                <p>₹1,153</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/67366309/r/il/6d63fc/8771735825/il_1588xN.8771735825_nd6u.jpg"
+                    width="100%" />
+                <h3>Pastel Crochet Flower Bunch</h3>
+                <p>₹751</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/24994290/r/il/33ef68/6189884223/il_1588xN.6189884223_1510.jpg"
+                    width="100%" />
+                <h3>Sunflower Crochet Bouquet</h3>
+                <p>₹345</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/64133206/r/il/2cf80e/8356675444/il_1588xN.8356675444_hhdd.jpg"
+                    width="100%" />
+                <h3>Lavender Bloom Bouquet</h3>
+                <p>₹1,221</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://cdnnew.igp.com/f_auto,q_auto,t_prodl/products/p-lavender-crochet-flower-bouquet-single-piece-397869-m.jpg"
+                    width="100%" />
+                <h3>Crochet Tulip Bunch</h3>
+                <p>₹508</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/50969408/r/il/b9478b/7704799291/il_1588xN.7704799291_6tkb.jpg"
+                    width="100%" />
+                <h3>Colorful Wildflower Bouquet</h3>
+                <p>₹868</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/50969408/r/il/a19cf6/8250421047/il_1588xN.8250421047_5yem.jpg"
+                    width="100%" />
+                <h3>Mini Crochet Rose</h3>
+                <p>₹541</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/24994290/r/il/271fc0/4685002871/il_1588xN.4685002871_61tc.jpg"
+                    width="100%" />
+                <h3>Blooming Petal Bouquet</h3>
+                <p>₹1,035</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/56423010/r/il/005dd8/7806910354/il_1588xN.7806910354_rd09.jpg"
+                    width="100%" />
+                <h3>Handcrafted Floral Bunch</h3>
+                <p>₹547</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
             </div>
         </div>
-        <div class="product">
-            <img src="https://m.media-amazon.com/images/I/51gfJaalN7L._AC_UF1000,1000_QL80_.jpg" width="100%"/>
-            <h3>Soft Brown Companion Bear</h3>
-            <p>₹1,362</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
+
+        <h3>Wall Hangings</h3>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/64235689/r/il/d90cd9/8347361515/il_1588xN.8347361515_5sx9.jpg"
+                    width="100%" />
+                <h3>Boho Macrame Wall Hanging</h3>
+                <p>₹718</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/51028qmSKJL._SY300_SX300_QL70_FMwebp_.jpg" width="100%" />
+                <h3>Owl Evil Eye Wall Decor</h3>
+                <p>₹744</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/68278858/r/il/cfee55/8703363964/il_1588xN.8703363964_13jh.jpg"
+                    width="100%" />
+                <h3>Woven Floral Wall Art</h3>
+                <p>₹1,533</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/65931851/r/il/0d473b/8722505385/il_1588xN.8722505385_9a7j.jpg"
+                    width="100%" />
+                <h3>Handcrafted Wall Accent</h3>
+                <p>₹1,400</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/67140069/r/il/bfdcab/8749920370/il_1588xN.8749920370_6pc0.jpg"
+                    width="100%" />
+                <h3>Rustic Hanging Decor</h3>
+                <p>₹538</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://rukminim2.flixcart.com/image/3200/4260/xif0q/wall-decoration/t/e/0/owl-evil-eye-wooden-wall-hanging-multicolor-handcrafted-decor-1-enriched-0-original-imahhpmdyh9mbdw9.jpeg?q=60"
+                    width="100%" />
+                <h3>Colorful Artisan Wall Piece</h3>
+                <p>₹1,309</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/71ZTs+NWXPL._SX679_.jpg" width="100%" />
+                <h3>Bohemian Wall Tapestry</h3>
+                <p>₹1,847</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/63756210/r/il/df8524/8212234045/il_1588xN.8212234045_3vib.jpg"
+                    width="100%" />
+                <h3>Nature-Inspired Wall Hanging</h3>
+                <p>₹2,354</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.pinimg.com/736x/bd/bb/37/bdbb37a0efc73ac8300156e68239eb87.jpg" width="100%" />
+                <h3>Statement Wall Decor</h3>
+                <p>₹1,928</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.pinimg.com/1200x/8e/08/6e/8e086e093ebda1e168afcf7ad71fcb25.jpg" width="100%" />
+                <h3>Artisan Wall Display</h3>
+                <p>₹2,130</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
             </div>
         </div>
-        <div class="product">
-            <img src="https://i.pinimg.com/236x/29/f3/cf/29f3cf1b04eaa1f79a68a6b75d7fa18f.jpg" width="100%"/>
-            <h3>Pastel Dream Teddy</h3>
-            <p>₹1,994</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
+
+        <h3>Home Decor</h3>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/68615523/r/il/027a4e/8910530711/il_1588xN.8910530711_r36j.jpg"
+                    width="100%" />
+                <h3>Handcrafted Ceramic Accent</h3>
+                <p>₹1,904</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/67529708/r/il/4066ef/8453643435/il_1588xN.8453643435_3lmu.jpg"
+                    width="100%" />
+                <h3>Boho Decorative Hanging</h3>
+                <p>₹2,561</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/58563699/r/il/12a123/6769300730/il_1588xN.6769300730_8wkp.jpg"
+                    width="100%" />
+                <h3>Rustic Tabletop Ornament</h3>
+                <p>₹1,170</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/55867491/r/il/5f74df/6704029846/il_1588xN.6704029846_k0vs.jpg"
+                    width="100%" />
+                <h3>Floral Home Accent</h3>
+                <p>₹415</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/67516569/r/il/31657f/8500559548/il_1588xN.8500559548_hyr0.jpg"
+                    width="100%" />
+                <h3>Artisan Room Decor</h3>
+                <p>₹2,379</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/66796951/r/il/bcbc1a/8796801569/il_1588xN.8796801569_hk25.jpg"
+                    width="100%" />
+                <h3>Cozy Shelf Display</h3>
+                <p>₹2,344</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/68110675/r/il/5ebe84/8586643572/il_1588xN.8586643572_hn0x.jpg"
+                    width="100%" />
+                <h3>Minimalist Decorative Piece</h3>
+                <p>₹2,458</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/68378593/r/il/e31966/8791574673/il_1588xN.8791574673_cxul.jpg"
+                    width="100%" />
+                <h3>Colorful Statement Accent</h3>
+                <p>₹2,863</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/59126473/r/il/6a5d28/8372055934/il_1588xN.8372055934_mk5k.jpg"
+                    width="100%" />
+                <h3>Handmade Home Keepsake</h3>
+                <p>₹2,476</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/63040658/r/il/e4bb9c/7677173823/il_1588xN.7677173823_3w6y.jpg"
+                    width="100%" />
+                <h3>Charming Decorative Ornament</h3>
+                <p>₹2,343</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
             </div>
         </div>
-        <div class="product">
-            <img src="https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6a046a13f92825e913e137d0/chatgpt-image-may-13-2026-05_38_54-pm-640x640.png" width="100%"/>
-            <h3>Hug Me Plush Bear</h3>
-            <p>₹1,399</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
+
+        <h3>For my girlies</h3>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/68687717/r/il/a3b8be/8998652913/il_1588xN.8998652913_metc.jpg"
+                    width="100%" />
+                <h3>Sparkling Bestie Gift Set</h3>
+                <p>₹1,898</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/68687717/r/il/e2c76f/8950861920/il_1588xN.8950861920_dndh.jpg"
+                    width="100%" />
+                <h3>Girls Night Keepsake</h3>
+                <p>₹1,558</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/68687717/r/il/446466/8950861914/il_1588xN.8950861914_hdxf.jpg"
+                    width="100%" />
+                <h3>Self-Care Treat Box</h3>
+                <p>₹1,455</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/68687717/r/il/801945/8950861928/il_1588xN.8950861928_3h10.jpg"
+                    width="100%" />
+                <h3>Sweetheart Charm Accessory</h3>
+                <p>₹1,790</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/68687717/r/il/14fc21/8998652989/il_1588xN.8998652989_9ge6.jpg"
+                    width="100%" />
+                <h3>Best Friends Forever Keepsake</h3>
+                <p>₹1,900</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
             </div>
         </div>
-        <div class="product">
-            <img src="https://m.media-amazon.com/images/I/715mAMlWMBL._SY550_.jpg" width="100%"/>
-            <h3>Fluffy Cuddle Buddy Bear</h3>
-            <p>₹1,674</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
+
+        <h3>Night lights</h3>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/54037664/r/il/ac2a81/8777276334/il_1588xN.8777276334_sqte.jpg"
+                    width="100%" />
+                <h3>Moon Glow Night Light</h3>
+                <p>₹1,333</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/54037664/r/il/d4a5af/8825093981/il_1588xN.8825093981_c50j.jpg"
+                    width="100%" />
+                <h3>Dreamy Bedside Lamp</h3>
+                <p>₹1,361</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/54037664/r/il/7533f8/8826950375/il_1588xN.8826950375_amy4.jpg"
+                    width="100%" />
+                <h3>Soft Glow LED Light</h3>
+                <p>₹1,631</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/54037664/r/il/f13823/8841865169/il_1588xN.8841865169_6dfw.jpg"
+                    width="100%" />
+                <h3>Starry Night Lamp</h3>
+                <p>₹720</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/64402916/r/il/719bab/8442917254/il_1588xN.8442917254_8pdh.jpg"
+                    width="100%" />
+                <h3>Cozy Glow Night Light</h3>
+                <p>₹597</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
             </div>
         </div>
-        <div class="product">
-            <img src="https://rukminim2.flixcart.com/image/480/640/xif0q/stuffed-toy/e/o/v/3-feet-long-standing-cute-soft-teddy-bear-for-gift-bithday-original-imahjm4qwzdzkvu4.jpeg?q=60" width="100%"/>
-            <h3>Giant Cuddle Teddy</h3>
-            <p>₹2,191</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
+
+        <h3>Musical box</h3>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/60420197/r/il/5a368c/8607670321/il_1588xN.8607670321_7ih0.jpg"
+                    width="100%" />
+                <h3>Melody Keepsake Music Box</h3>
+                <p>₹2,906</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/60420197/r/il/012a37/8593871405/il_1588xN.8593871405_8ejb.jpg"
+                    width="100%" />
+                <h3>Vintage Tune Jewelry Box</h3>
+                <p>₹1,621</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/60420197/r/il/5b4718/8593819439/il_1588xN.8593819439_q3f8.jpg"
+                    width="100%" />
+                <h3>Dancing Ballerina Music Box</h3>
+                <p>₹1,102</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/60420197/r/il/c5599b/8593819413/il_1588xN.8593819413_754e.jpg"
+                    width="100%" />
+                <h3>Heart-Shaped Melody Box</h3>
+                <p>₹3,413</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/60420197/r/il/910908/8594098459/il_1588xN.8594098459_nem7.jpg"
+                    width="100%" />
+                <h3>Woodland Song Music Box</h3>
+                <p>₹1,139</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/60420197/r/il/88d4f9/8593819409/il_1588xN.8593819409_rm1x.jpg"
+                    width="100%" />
+                <h3>Romantic Tune Keepsake</h3>
+                <p>₹2,722</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/60420197/r/il/2bb0a7/8594098517/il_1588xN.8594098517_7ly1.jpg"
+                    width="100%" />
+                <h3>Classic Music Box</h3>
+                <p>₹1,146</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/60420197/r/il/2c3831/8546004986/il_1588xN.8546004986_qfrb.jpg"
+                    width="100%" />
+                <h3>Floral Melody Keepsake</h3>
+                <p>₹3,425</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/60420197/r/il/2aa186/8594098343/il_1588xN.8594098343_4kl8.jpg"
+                    width="100%" />
+                <h3>Sweet Serenade Music Box</h3>
+                <p>₹1,256</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/60420197/r/il/ce08ac/8594098555/il_1588xN.8594098555_603s.jpg"
+                    width="100%" />
+                <h3>Twilight Tune Keepsake</h3>
+                <p>₹3,449</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/60420197/r/il/894cd3/7865685416/il_1588xN.7865685416_p3t2.jpg"
+                    width="100%" />
+                <h3>Keepsake Melody Chest</h3>
+                <p>₹1,618</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
             </div>
         </div>
-        <div class="product">
-            <img src="https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/2026/JANUARY/17/96cbpQGq_3ae772d40de24a7ab7692d6d49e24969.jpg" width="100%"/>
-            <h3>Little Love Bear</h3>
-            <p>₹606</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
+
+        <h3>A special collection for glass lovers</h3>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/58396268/r/il/1a0e4d/7702200143/il_1588xN.7702200143_cbvp.jpg" />
+                <h3>Stained Glass Suncatcher</h3>
+                <p>₹837</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/58396268/r/il/55c70f/7702185901/il_1588xN.7702185901_f5v3.jpg"
+                    width="100%" />
+                <h3>Handblown Glass Vase</h3>
+                <p>₹1,211</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/58396268/r/il/e6ae32/7654233174/il_1588xN.7654233174_ngij.jpg"
+                    width="100%" />
+                <h3>Colorful Glass Art Piece</h3>
+                <p>₹1,478</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/58396268/r/il/db92f5/7597096771/il_1588xN.7597096771_q688.jpg"
+                    width="100%" />
+                <h3>Glass Flower Ornament</h3>
+                <p>₹2,271</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/62243123/r/il/2060cd/8690700617/il_1588xN.8690700617_qez5.jpg"
+                    width="100%" />
+                <h3>Rainbow Glass Window Charm</h3>
+                <p>₹970</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/62243123/r/il/2d6809/8701625723/il_1588xN.8701625723_lpkv.jpg"
+                    width="100%" />
+                <h3>Artisan Glass Decor</h3>
+                <p>₹649</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/62243123/r/il/be39e1/8701625609/il_1588xN.8701625609_bb1r.jpg"
+                    width="100%" />
+                <h3>Glass Garden Keepsake</h3>
+                <p>₹2,359</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/64328454/r/il/4a2220/7921931184/il_1588xN.7921931184_efer.jpg"
+                    width="100%" />
+                <h3>Decorative Glass Accent</h3>
+                <p>₹1,466</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/64328454/r/il/738505/7969882571/il_1588xN.7969882571_ov13.jpg"
+                    width="100%" />
+                <h3>Handcrafted Glass Figurine</h3>
+                <p>₹681</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/64328454/r/il/de10d4/7969882625/il_1588xN.7969882625_l01c.jpg"
+                    width="100%" />
+                <h3>Vibrant Glass Art</h3>
+                <p>₹1,982</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/64328454/r/il/e5c0f0/7921931198/il_1588xN.7921931198_g7qg.jpg"
+                    width="100%" />
+                <h3>Glass Bloom Ornament</h3>
+                <p>₹1,079</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.etsystatic.com/64328454/r/il/678c27/7969882627/il_1588xN.7969882627_5ds6.jpg"
+                    width="100%" />
+                <h3>Elegant Glass Display Piece</h3>
+                <p>₹2,400</p>
+                <div class="quantity-controls">
+                    <button class="increase-quantity">+</button>
+                    <p class="product-quantity">0</p>
+                    <button class="decrease-quantity">-</button>
+                </div>
             </div>
         </div>
     </div>
 
-    <h3>Crochet Flowers</h3>
-    <div class="main">
-        <div class="product">
-            <img src="https://m.media-amazon.com/images/I/7152s8nGFIL._SX679_.jpg" width="100%"/>
-            <h3>Crochet Daisy Bouquet</h3>
-            <p>₹1,208</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/35564099/r/il/489101/5256654629/il_1588xN.5256654629_ocr7.jpg" width="100%"/>
-            <h3>Handmade Rose Bouquet</h3>
-            <p>₹1,153</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/67366309/r/il/6d63fc/8771735825/il_1588xN.8771735825_nd6u.jpg" width="100%"/>
-            <h3>Pastel Crochet Flower Bunch</h3>
-            <p>₹751</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/24994290/r/il/33ef68/6189884223/il_1588xN.6189884223_1510.jpg" width="100%"/>
-            <h3>Sunflower Crochet Bouquet</h3>
-            <p>₹345</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/64133206/r/il/2cf80e/8356675444/il_1588xN.8356675444_hhdd.jpg" width="100%"/>
-            <h3>Lavender Bloom Bouquet</h3>
-            <p>₹1,221</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://cdnnew.igp.com/f_auto,q_auto,t_prodl/products/p-lavender-crochet-flower-bouquet-single-piece-397869-m.jpg" width="100%"/>
-            <h3>Crochet Tulip Bunch</h3>
-            <p>₹508</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/50969408/r/il/b9478b/7704799291/il_1588xN.7704799291_6tkb.jpg" width="100%"/>
-            <h3>Colorful Wildflower Bouquet</h3>
-            <p>₹868</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/50969408/r/il/a19cf6/8250421047/il_1588xN.8250421047_5yem.jpg" width="100%"/>
-            <h3>Mini Crochet Rose</h3>
-            <p>₹541</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/24994290/r/il/271fc0/4685002871/il_1588xN.4685002871_61tc.jpg" width="100%"/>
-            <h3>Blooming Petal Bouquet</h3>
-            <p>₹1,035</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/56423010/r/il/005dd8/7806910354/il_1588xN.7806910354_rd09.jpg" width="100%"/>
-            <h3>Handcrafted Floral Bunch</h3>
-            <p>₹547</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-    </div>
-
-    <h3>Wall Hangings</h3>
-    <div class="main">
-        <div class="product">
-            <img src="https://i.etsystatic.com/64235689/r/il/d90cd9/8347361515/il_1588xN.8347361515_5sx9.jpg" width="100%"/>
-            <h3>Boho Macrame Wall Hanging</h3>
-            <p>₹718</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://m.media-amazon.com/images/I/51028qmSKJL._SY300_SX300_QL70_FMwebp_.jpg" width="100%"/>
-            <h3>Owl Evil Eye Wall Decor</h3>
-            <p>₹744</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/68278858/r/il/cfee55/8703363964/il_1588xN.8703363964_13jh.jpg" width="100%"/>
-            <h3>Woven Floral Wall Art</h3>
-            <p>₹1,533</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/65931851/r/il/0d473b/8722505385/il_1588xN.8722505385_9a7j.jpg" width="100%"/>
-            <h3>Handcrafted Wall Accent</h3>
-            <p>₹1,400</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/67140069/r/il/bfdcab/8749920370/il_1588xN.8749920370_6pc0.jpg" width="100%"/>
-            <h3>Rustic Hanging Decor</h3>
-            <p>₹538</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://rukminim2.flixcart.com/image/3200/4260/xif0q/wall-decoration/t/e/0/owl-evil-eye-wooden-wall-hanging-multicolor-handcrafted-decor-1-enriched-0-original-imahhpmdyh9mbdw9.jpeg?q=60" width="100%"/>
-            <h3>Colorful Artisan Wall Piece</h3>
-            <p>₹1,309</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://m.media-amazon.com/images/I/71ZTs+NWXPL._SX679_.jpg" width="100%"/>
-            <h3>Bohemian Wall Tapestry</h3>
-            <p>₹1,847</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/63756210/r/il/df8524/8212234045/il_1588xN.8212234045_3vib.jpg" width="100%"/>
-            <h3>Nature-Inspired Wall Hanging</h3>
-            <p>₹2,354</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.pinimg.com/736x/bd/bb/37/bdbb37a0efc73ac8300156e68239eb87.jpg" width="100%"/>
-            <h3>Statement Wall Decor</h3>
-            <p>₹1,928</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.pinimg.com/1200x/8e/08/6e/8e086e093ebda1e168afcf7ad71fcb25.jpg" width="100%"/>
-            <h3>Artisan Wall Display</h3>
-            <p>₹2,130</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-    </div>
-
-    <h3>Home Decor</h3>
-    <div class="main">
-        <div class="product">
-            <img src="https://i.etsystatic.com/68615523/r/il/027a4e/8910530711/il_1588xN.8910530711_r36j.jpg" width="100%"/>
-            <h3>Handcrafted Ceramic Accent</h3>
-            <p>₹1,904</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/67529708/r/il/4066ef/8453643435/il_1588xN.8453643435_3lmu.jpg" width="100%"/>
-            <h3>Boho Decorative Hanging</h3>
-            <p>₹2,561</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/58563699/r/il/12a123/6769300730/il_1588xN.6769300730_8wkp.jpg" width="100%"/>
-            <h3>Rustic Tabletop Ornament</h3>
-            <p>₹1,170</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/55867491/r/il/5f74df/6704029846/il_1588xN.6704029846_k0vs.jpg" width="100%"/>
-            <h3>Floral Home Accent</h3>
-            <p>₹415</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/67516569/r/il/31657f/8500559548/il_1588xN.8500559548_hyr0.jpg" width="100%"/>
-            <h3>Artisan Room Decor</h3>
-            <p>₹2,379</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/66796951/r/il/bcbc1a/8796801569/il_1588xN.8796801569_hk25.jpg" width="100%"/>
-            <h3>Cozy Shelf Display</h3>
-            <p>₹2,344</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/68110675/r/il/5ebe84/8586643572/il_1588xN.8586643572_hn0x.jpg" width="100%"/>
-            <h3>Minimalist Decorative Piece</h3>
-            <p>₹2,458</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/68378593/r/il/e31966/8791574673/il_1588xN.8791574673_cxul.jpg" width="100%"/>
-            <h3>Colorful Statement Accent</h3>
-            <p>₹2,863</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/59126473/r/il/6a5d28/8372055934/il_1588xN.8372055934_mk5k.jpg" width="100%"/>
-            <h3>Handmade Home Keepsake</h3>
-            <p>₹2,476</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/63040658/r/il/e4bb9c/7677173823/il_1588xN.7677173823_3w6y.jpg" width="100%"/>
-            <h3>Charming Decorative Ornament</h3>
-            <p>₹2,343</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-    </div>
-
-    <h3>For my girlies</h3>
-    <div class="main">
-        <div class="product">
-            <img src="https://i.etsystatic.com/68687717/r/il/a3b8be/8998652913/il_1588xN.8998652913_metc.jpg" width="100%"/>
-            <h3>Sparkling Bestie Gift Set</h3>
-            <p>₹1,898</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/68687717/r/il/e2c76f/8950861920/il_1588xN.8950861920_dndh.jpg" width="100%"/>
-            <h3>Girls Night Keepsake</h3>
-            <p>₹1,558</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/68687717/r/il/446466/8950861914/il_1588xN.8950861914_hdxf.jpg" width="100%"/>
-            <h3>Self-Care Treat Box</h3>
-            <p>₹1,455</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/68687717/r/il/801945/8950861928/il_1588xN.8950861928_3h10.jpg" width="100%"/>
-            <h3>Sweetheart Charm Accessory</h3>
-            <p>₹1,790</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/68687717/r/il/14fc21/8998652989/il_1588xN.8998652989_9ge6.jpg" width="100%"/>
-            <h3>Best Friends Forever Keepsake</h3>
-            <p>₹1,900</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-    </div>
-
-    <h3>Night lights</h3>
-    <div class="main">
-        <div class="product">
-            <img src="https://i.etsystatic.com/54037664/r/il/ac2a81/8777276334/il_1588xN.8777276334_sqte.jpg" width="100%"/>
-            <h3>Moon Glow Night Light</h3>
-            <p>₹1,333</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/54037664/r/il/d4a5af/8825093981/il_1588xN.8825093981_c50j.jpg" width="100%"/>
-            <h3>Dreamy Bedside Lamp</h3>
-            <p>₹1,361</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/54037664/r/il/7533f8/8826950375/il_1588xN.8826950375_amy4.jpg" width="100%"/>
-            <h3>Soft Glow LED Light</h3>
-            <p>₹1,631</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/54037664/r/il/f13823/8841865169/il_1588xN.8841865169_6dfw.jpg" width="100%"/>
-            <h3>Starry Night Lamp</h3>
-            <p>₹720</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/64402916/r/il/719bab/8442917254/il_1588xN.8442917254_8pdh.jpg" width="100%"/>
-            <h3>Cozy Glow Night Light</h3>
-            <p>₹597</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-    </div>
-
-    <h3>Musical box</h3>
-    <div class="main">
-        <div class="product">
-            <img src="https://i.etsystatic.com/60420197/r/il/5a368c/8607670321/il_1588xN.8607670321_7ih0.jpg" width="100%"/>
-            <h3>Melody Keepsake Music Box</h3>
-            <p>₹2,906</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/60420197/r/il/012a37/8593871405/il_1588xN.8593871405_8ejb.jpg" width="100%"/>
-            <h3>Vintage Tune Jewelry Box</h3>
-            <p>₹1,621</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/60420197/r/il/5b4718/8593819439/il_1588xN.8593819439_q3f8.jpg" width="100%"/>
-            <h3>Dancing Ballerina Music Box</h3>
-            <p>₹1,102</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/60420197/r/il/c5599b/8593819413/il_1588xN.8593819413_754e.jpg" width="100%"/>
-            <h3>Heart-Shaped Melody Box</h3>
-            <p>₹3,413</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/60420197/r/il/910908/8594098459/il_1588xN.8594098459_nem7.jpg" width="100%"/>
-            <h3>Woodland Song Music Box</h3>
-            <p>₹1,139</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/60420197/r/il/88d4f9/8593819409/il_1588xN.8593819409_rm1x.jpg" width="100%"/>
-            <h3>Romantic Tune Keepsake</h3>
-            <p>₹2,722</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/60420197/r/il/2bb0a7/8594098517/il_1588xN.8594098517_7ly1.jpg" width="100%"/>
-            <h3>Classic Music Box</h3>
-            <p>₹1,146</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/60420197/r/il/2c3831/8546004986/il_1588xN.8546004986_qfrb.jpg" width="100%"/>
-            <h3>Floral Melody Keepsake</h3>
-            <p>₹3,425</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/60420197/r/il/2aa186/8594098343/il_1588xN.8594098343_4kl8.jpg" width="100%"/>
-            <h3>Sweet Serenade Music Box</h3>
-            <p>₹1,256</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/60420197/r/il/ce08ac/8594098555/il_1588xN.8594098555_603s.jpg" width="100%"/>
-            <h3>Twilight Tune Keepsake</h3>
-            <p>₹3,449</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/60420197/r/il/894cd3/7865685416/il_1588xN.7865685416_p3t2.jpg" width="100%"/>
-            <h3>Keepsake Melody Chest</h3>
-            <p>₹1,618</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-    </div>
-
-    <h3>A special collection for glass lovers</h3>
-    <div class="main">
-        <div class="product">
-            <img src="https://i.etsystatic.com/58396268/r/il/1a0e4d/7702200143/il_1588xN.7702200143_cbvp.jpg"/>
-            <h3>Stained Glass Suncatcher</h3>
-            <p>₹837</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/58396268/r/il/55c70f/7702185901/il_1588xN.7702185901_f5v3.jpg" width="100%"/>
-            <h3>Handblown Glass Vase</h3>
-            <p>₹1,211</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/58396268/r/il/e6ae32/7654233174/il_1588xN.7654233174_ngij.jpg" width="100%"/>
-            <h3>Colorful Glass Art Piece</h3>
-            <p>₹1,478</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/58396268/r/il/db92f5/7597096771/il_1588xN.7597096771_q688.jpg" width="100%"/>
-            <h3>Glass Flower Ornament</h3>
-            <p>₹2,271</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/62243123/r/il/2060cd/8690700617/il_1588xN.8690700617_qez5.jpg" width="100%"/>
-            <h3>Rainbow Glass Window Charm</h3>
-            <p>₹970</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/62243123/r/il/2d6809/8701625723/il_1588xN.8701625723_lpkv.jpg" width="100%"/>
-            <h3>Artisan Glass Decor</h3>
-            <p>₹649</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/62243123/r/il/be39e1/8701625609/il_1588xN.8701625609_bb1r.jpg" width="100%"/>
-            <h3>Glass Garden Keepsake</h3>
-            <p>₹2,359</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/64328454/r/il/4a2220/7921931184/il_1588xN.7921931184_efer.jpg" width="100%"/>
-            <h3>Decorative Glass Accent</h3>
-            <p>₹1,466</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/64328454/r/il/738505/7969882571/il_1588xN.7969882571_ov13.jpg" width="100%"/>
-            <h3>Handcrafted Glass Figurine</h3>
-            <p>₹681</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/64328454/r/il/de10d4/7969882625/il_1588xN.7969882625_l01c.jpg" width="100%"/>
-            <h3>Vibrant Glass Art</h3>
-            <p>₹1,982</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/64328454/r/il/e5c0f0/7921931198/il_1588xN.7921931198_g7qg.jpg" width="100%"/>
-            <h3>Glass Bloom Ornament</h3>
-            <p>₹1,079</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-        <div class="product">
-            <img src="https://i.etsystatic.com/64328454/r/il/678c27/7969882627/il_1588xN.7969882627_5ds6.jpg" width="100%"/>
-            <h3>Elegant Glass Display Piece</h3>
-            <p>₹2,400</p>
-            <div class="cart-buttons">
-                <button class="plus">+</button>
-                <p class="count">0</p>
-                <button class="minus">-</button>
-            </div>
-        </div>
-    </div>
-    </div>
-
-    <div class="ending">
-<p>For gift ideas for upcoming occassions</p>
-    <button>Join our newsletter</button>
-    <p>Follow us on:
+    <div class="site-footer">
+        <p>For gift ideas for upcoming occassions</p>
+        <button>Join our newsletter</button>
+        <p>Follow us on:
         <ul>
             <li><a href="https://www.instagram.com/etsy/?hl=en">Instagram</a></li>
             <li><a href="https://www.facebook.com/Etsy/">Facebook</a></li>
             <li><a href="https://in.pinterest.com/etsy/">Pinterest</a></li>
         </ul>
-    </p>
-</div>
+        </p>
+    </div>
 
-<script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
-</html>
 
+</html>

@@ -1,78 +1,105 @@
-body {
+* {
+    box-sizing: border-box;
+}
 
+body {
+    margin: 0;
+    padding: clamp(12px, 3vw, 32px);
     background-image: url("jei-lee-DHIVyfAPFqQ-unsplash.jpg");
     cursor: url("raspberry-cursor.png") 8 6, auto;
-
 }
 
 .site-header {
-
+    margin-bottom: 20px;
     font-family: "Qwitcher Grypen", cursive;
     font-weight: 400;
     font-style: normal;
-    font-size: 30px;
-    text-shadow: 0px 0px 2px black;
+    text-align: center;
+    text-shadow: 0 0 2px black;
+}
 
+.site-header h1 {
+    margin: 0;
+    font-size: clamp(3rem, 8vw, 6rem);
+}
+
+.site-header h2 {
+    margin: 0 0 12px;
+    font-size: clamp(1.25rem, 3vw, 2rem);
+}
+
+.intro-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+    gap: clamp(8px, 2vw, 16px);
+    max-width: 1400px;
+    margin: 0 auto 24px;
+}
+
+.intro-gallery img {
+    width: 100%;
+    height: clamp(120px, 20vw, 220px);
+    border-radius: 12px;
+    object-fit: cover;
 }
 
 .product-catalog {
-
+    max-width: 1400px;
+    margin: 0 auto;
+    color: white;
     font-family: "Crafty Girls", cursive;
     font-weight: 400;
     font-style: normal;
-    text-shadow: 0 0px 6px black;
-    color: white;
+    text-shadow: 0 0 6px black;
 }
 
-.site-footer {
-    font-family: "Qwitcher Grypen", cursive;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 30px;
-    text-shadow: 0px 0px 1px black;
-}
-
-.cart-summary {
+.search-controls {
     display: flex;
-    direction: horizontal;
-    gap: 20px;
-}
-
-.cart-quantity {
-    border-radius: 12px;
-    background: pink;
+    gap: 8px;
+    max-width: 480px;
 }
 
 .search-input {
-    width: max-content;
-    margin-top: 20px;
-    margin-bottom: 20px;
-    margin-left: 0;
-    margin-right: 0;
-    border-color: pink;
+    flex: 1;
+    min-width: 0;
+    margin: 20px 0;
+    border: 1px solid pink;
     border-radius: 14px;
-    padding-left: 6px;
-    padding-right: 6px;
-    padding-top: 4px;
-    padding-bottom: 4px;
+    padding: 6px;
+    font: inherit;
     font-style: italic;
 }
 
 .search-button {
-    width: max-content;
-    margin-top: 20px;
-    margin-bottom: 20px;
-    margin-left: 0;
-    margin-right: 0;
+    flex: 0 0 auto;
+    margin: 20px 0;
     border: none;
+    border-radius: 6px;
+    padding: 4px 10px;
     background: pink;
-    border-radius: 5.6px;
-    padding-left: 6px;
-    padding-right: 6px;
-    padding-top: 4px;
-    padding-bottom: 4px;
     color: white;
+    font: inherit;
     font-style: italic;
+    cursor: pointer;
+}
+
+.cart-summary {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.cart-summary p {
+    margin: 0;
+}
+
+.cart-quantity {
+    min-width: 2rem;
+    min-height: 2rem;
+    border: none;
+    border-radius: 12px;
+    background: pink;
 }
 
 .button,
@@ -80,36 +107,29 @@ body {
 .decrease-quantity {
     display: block;
     width: max-content;
-    margin-bottom: 2px;
-    margin-left: auto;
-    margin-right: auto;
+    min-width: 2rem;
+    min-height: 2rem;
+    margin: 0 auto 2px;
     border: none;
+    border-radius: 6px;
+    padding: 4px 8px;
     background: #ff5d8f;
-    border-radius: 5.6px;
-    padding-left: 6px;
-    padding-right: 6px;
-    padding-top: 4px;
-    padding-bottom: 4px;
     color: white;
-    font-weight: bold;
     font-family: "Crafty Girls", cursive;
     font-weight: 400;
     font-style: normal;
     text-shadow: 6px -6px 6px white;
-    cursor: url("raspberry-cursor.png")16 13, auto;
+    cursor: url("raspberry-cursor.png") 16 13, pointer;
 }
 
 .quantity-controls {
     display: flex;
     align-items: center;
     gap: 6px;
-
 }
 
 .quantity-controls .button {
-    margin-left: 0;
-    margin-right: 0;
-    min-width: 2rem;
+    margin: 0;
 }
 
 .quantity-controls .product-quantity {
@@ -119,36 +139,81 @@ body {
 
 .product-card {
     display: flex;
+    min-width: 0;
     flex-direction: column;
-    background-color: #ffc2d1;
-    padding: 10px;
-    border: 2px solid;
-    border-color: #ffc2d1;
-    border-radius: 12px;
-    box-shadow: 18px 0px 18px 0px #ff499e;
-    ;
     align-items: center;
+    border: 2px solid #ffc2d1;
+    border-radius: 12px;
+    padding: 10px;
+    background-color: #ffc2d1;
+    box-shadow: 18px 0 18px #ff499e;
+    text-align: center;
 }
 
 .product-card img {
+    display: block;
     width: 100%;
+    max-width: 100%;
     height: 180px;
     object-fit: contain;
-}
-
-.product-card:hover {
-    Background: linear-gradient(#ff499e, #ffb8de);
 }
 
 .product-card h3,
 .product-card p {
     margin: 6px 0;
-    text-shadow: 0 0px 2px white;
+    text-shadow: 0 0 2px white;
+}
+
+.product-card h3 {
+    overflow-wrap: anywhere;
+}
+
+.product-card:hover {
+    background: linear-gradient(#ff499e, #ffb8de);
 }
 
 .product-grid {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    align-items: stretch;
+    gap: clamp(12px, 2vw, 20px);
+}
 
+.site-footer {
+    margin-top: 32px;
+    font-family: "Qwitcher Grypen", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    text-align: center;
+    text-shadow: 0 0 1px black;
+}
+
+.site-footer ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    padding: 0;
+    list-style: none;
+}
+
+@media (max-width: 480px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .product-card {
+        padding: 8px;
+    }
+
+    .product-card img {
+        height: 140px;
+    }
+}
+
+@media (max-width: 340px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
 }

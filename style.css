@@ -189,6 +189,11 @@ body {
     text-shadow: 0 0 1px black;
 }
 
+.site-footer .search-button {
+    font-family: "Crafty Girls", cursive;
+    font-size: 1rem;
+}
+
 .site-footer ul {
     display: flex;
     justify-content: center;
